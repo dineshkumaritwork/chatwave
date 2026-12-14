@@ -1,0 +1,21 @@
+# ChatWave backend settings. NOT stored in the project on purpose.
+# Copy this file to:   <your home folder>/.chatwave/chatwave.properties
+#   Windows: C:\Users\<you>\.chatwave\chatwave.properties
+#   Linux/macOS: ~/.chatwave/chatwave.properties
+# (or point to another location with -Dchatwave.config=... / CHATWAVE_CONFIG)
+# Any key can also be a JVM option (-Dchatwave.db.password=...) or an env var (CHATWAVE_DB_PASSWORD).
+# Restart the server after editing.
+
+# --- Database (MySQL) ---
+chatwave.db.url=jdbc:mysql://localhost:3306/hey_chat?useSSL=false&allowPublicKeyRetrieval=true
+chatwave.db.user=root
+chatwave.db.password=CHANGE_ME
+
+# --- Public base URL the phone uses to reach this server (no /ChatWave, no trailing slash).
+# Used to build image / status / profile URLs sent to clients. Must match frontend EXPO_PUBLIC_API_URL.
+chatwave.public.base.url=https://your-tunnel-or-lan-address
+
+# --- Notify.lk SMS gateway (OTP) ---
+chatwave.notify.user.id=CHANGE_ME
+chatwave.notify.api.key=CHANGE_ME
+chatwave.notify.sender.id=NotifyDEMO

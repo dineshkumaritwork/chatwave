@@ -1,0 +1,71 @@
+﻿# ==========================================
+# FRONTEND - React Native / Expo
+# ==========================================
+
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/build/
+frontend/web-build/
+
+# Environment variables and secrets
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs
+frontend/log.txt
+frontend/js.txt
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+
+# ==========================================
+# ANDROID GENERATED FILES
+# ==========================================
+
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+frontend/android/.cxx/
+
+# ==========================================
+# BACKEND - JAVA / NETBEANS
+# ==========================================
+
+backend/build/
+backend/dist/
+backend/target/
+backend/nbproject/private/
+
+# ==========================================
+# BACKEND SECRETS
+# ==========================================
+
+backend/config/chatwave.properties
+backend/chatwave.properties
+backend/src/java/hibernate.cfg.xml
+
+# ==========================================
+# USER UPLOADS
+# ==========================================
+
+backend/web/media/*
+backend/web/profile-images/*
+
+# ==========================================
+# IDE / OS
+# ==========================================
+
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Android debug signing key
+frontend/android/app/debug.keystore
+
+# Temporary backend test servlet
+backend/src/java/controller/Test.java
